@@ -14,3 +14,28 @@ print("Product ID:",phone.product_id)
 print("Product Name:",phone.name)
 print("Price:",phone.price)
 print("Quantity:",phone.quantity)
+
+class Electronics(Product):
+    def get_discount(self):
+        return 0.10
+
+class Clothing(Product):
+    def get_discount(self):
+        return 0.15
+
+class Groceries(Product):
+    def get_discount(self):
+        return 0.05
+
+phone = Electronics("P001", "Samsung Phone", 500000, 10)
+shirt = Clothing("P002", "T-Shirt", 25000, 20)
+rice = Groceries("P003", "Rice", 3000, 50)
+
+print(phone.name, phone.price, phone.quantity)
+print("Electronics discount:", phone.get_discount() * 100, "%")
+
+print(shirt.name, shirt.price, shirt.quantity)
+print("Clothing discount:", shirt.get_discount() * 100, "%")
+
+print(rice.name, rice.price, rice.quantity)
+print("Groceries discount:", rice.get_discount() * 100, "%")
