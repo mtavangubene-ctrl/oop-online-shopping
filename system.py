@@ -1,5 +1,5 @@
 class Product:
-    def _init_(self, product_id, name, price, quantity):
+    def __init__(self, product_id, name, price, quantity):
         self.product_id = product_id
         self.name = name
         self.price = price
@@ -14,5 +14,3 @@ print("Product ID:",phone.product_id)
 print("Product Name:",phone.name)
 print("Price:",phone.price)
 print("Quantity:",phone.quantity)
-
-
