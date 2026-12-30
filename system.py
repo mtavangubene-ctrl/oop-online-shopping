@@ -14,7 +14,9 @@ print("Product ID:",phone.product_id)
 print("Product Name:",phone.name)
 print("Price:",phone.price)
 print("Quantity:",phone.quantity)
+#
 
+# Create product category subclasses with different discount rates
 class Electronics(Product):
     def get_discount(self):
         return 0.10
