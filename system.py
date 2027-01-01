@@ -41,3 +41,20 @@ print("Clothing discount:", shirt.get_discount() * 100, "%")
 
 print(rice.name, rice.price, rice.quantity)
 print("Groceries discount:", rice.get_discount() * 100, "%")
+
+# Apply the discount for each product category
+class DiscountCalculator:
+    def get_discount_amount(self, product):
+        return product.price * product.get_discount()
+
+    def get_final_price(self, product):
+        return product.price - self.get_discount_amount(product)
+
+
+calculator = DiscountCalculator()
+
+for item in [phone, shirt, rice]:
+    print("Product Name:", item.name)
+    print(f"Original Price: {item.price:")
+    print(f"Discount Amount: {calculator.get_discount_amount(item):}")
+    print(f"Price After Discount: {calculator.get_final_price(item):}")
